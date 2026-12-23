@@ -178,13 +178,32 @@ body {
 }
 
 .game-panel {
+    display: block;
     background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
     padding: 50px;
     border-radius: 15px;
     box-shadow: 0 10px 20px rgba(0,0,0,0.1);
     transition: transform 0.3s ease;
-    cursor: pointer;
     min-height: 200px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.game-panel--wip {
+    position: relative;
+    overflow: hidden;
+}
+
+.game-status-ribbon {
+    position: absolute;
+    top: 18px;
+    left: -38px;
+    width: 140px;
+    padding: 8px 0;
+    transform: rotate(-45deg);
+    background: #198754;
+    color: white;
+    font-weight: 700;
     text-align: center;
 }
 
@@ -196,6 +215,84 @@ body {
     color: white;
     margin-bottom: 15px;
     font-size: 2.2em;
+}
+
+.game-panel[href] h2 {
+    text-decoration: underline;
+}
+
+.site-footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.discord-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 18px;
+    border-radius: 8px;
+    background: #5865f2;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.discord-link:hover {
+    background: #4752c4;
+    transform: translateY(-2px);
+}
+
+.discord-icon {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+.discord-icon-detail {
+    fill: none;
+    stroke: #5865f2;
+    stroke-linecap: round;
+    stroke-width: 1.5;
+}
+
+.game-page {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.game-page-title {
+    color: white;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+}
+
+.game-artwork {
+    margin-bottom: 24px;
+}
+
+.game-panel .game-artwork {
+    margin-bottom: 0;
+}
+
+.game-artwork iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+.game-embed-container iframe {
+    max-width: 100%;
+}
+
+.game-page-back {
+    margin-top: 20px;
+}
+
+.game-page-back a {
+    color: white;
 }
 
 @media (min-width: 768px) {
